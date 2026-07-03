@@ -53,7 +53,7 @@ class Solution:
         starting_damage = grid[0][0]
         heapq.heappush(min_heap, (starting_damage, 0, 0))
 
-        while mean_heap:
+        while min_heap:
             damage_so_far, row, col = heapq.heappop(min_heap)
 
             if min_damage[row][col] is not None:
